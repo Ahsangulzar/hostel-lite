@@ -1,0 +1,11 @@
+{
+  "name": "hostel-lite",
+  "version": "0.1.0",
+  "description": "Dependency-free open-source toolkit for small hostels: rooms, beds, residents, pro-rated monthly fees and overdue tracking.",
+  "type": "module",
+  "main": "src/hostel.js",
+  "license": "MIT",
+  "author": "Muhammad Ahsan Gulzar",
+  "scripts": { "test": "node --test" },
+  "keywords": ["hostel", "hostel-management", "pakistan", "urdu", "open-source"]
+}
